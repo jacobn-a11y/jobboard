@@ -37022,5 +37022,135 @@
         "count": 42
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-03T10:17:13.827Z",
+    "durationMs": 807354,
+    "summary": {
+      "totalIngested": 7362,
+      "afterDedup": 6812,
+      "afterFilter": 1093,
+      "afterQualityFilter": 271,
+      "created": 141,
+      "updated": 130,
+      "expired": 152,
+      "deleted": 143,
+      "skipped": 822,
+      "errors": 0
+    },
+    "uniqueCompanies": 99,
+    "uniqueStates": [
+      "Alabama",
+      "Alaska",
+      "Alberta",
+      "Arizona",
+      "Arkansas",
+      "British Columbia",
+      "California",
+      "Canada",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "District of Columbia",
+      "Florida",
+      "GB",
+      "Georgia",
+      "Hawaii",
+      "Idaho",
+      "Illinois",
+      "Inc.",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "LLC",
+      "LLC.",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Metropolitan City of Naples",
+      "Michigan",
+      "Minnesota",
+      "Missouri",
+      "Montana",
+      "Nevada",
+      "New Hampshire",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "ON",
+      "Ohio",
+      "Oklahoma",
+      "Ontario",
+      "Oregon",
+      "Pennsylvania",
+      "Province of Potenza",
+      "Rhineland-Palatinate",
+      "South Carolina",
+      "South Dakota",
+      "Tennessee",
+      "Texas",
+      "Tokyo",
+      "Utah",
+      "Virginia",
+      "Washington",
+      "West Virginia",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "listingsByCategory": {
+      "project-management": 918,
+      "operations": 175
+    },
+    "listingsByIndustry": {
+      "Architecture & Engineering": 1093
+    },
+    "unmatchedIndustries": [],
+    "aiCallsMade": 0,
+    "aiCallsSkipped": 0,
+    "topCompanies": [
+      {
+        "name": "ardurra.com",
+        "count": 103
+      },
+      {
+        "name": "Donald W. McIntosh Associates",
+        "count": 61
+      },
+      {
+        "name": "Helix Electric",
+        "count": 51
+      },
+      {
+        "name": "Partner Engineering",
+        "count": 51
+      },
+      {
+        "name": "MD Design",
+        "count": 48
+      },
+      {
+        "name": "Salas O'Brien",
+        "count": 47
+      },
+      {
+        "name": "DOWL",
+        "count": 46
+      },
+      {
+        "name": "KPFF Consulting Engineers Iowa",
+        "count": 43
+      },
+      {
+        "name": "Perkins and Will",
+        "count": 43
+      },
+      {
+        "name": "LaBella Associates, D.P.C.",
+        "count": 40
+      }
+    ]
   }
 ]
