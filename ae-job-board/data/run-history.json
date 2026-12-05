@@ -37292,5 +37292,141 @@
         "count": 43
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-05T17:11:06.510Z",
+    "durationMs": 758488,
+    "summary": {
+      "totalIngested": 8937,
+      "afterDedup": 8417,
+      "afterFilter": 1370,
+      "afterQualityFilter": 270,
+      "created": 138,
+      "updated": 132,
+      "expired": 148,
+      "deleted": 137,
+      "skipped": 1100,
+      "errors": 0
+    },
+    "uniqueCompanies": 142,
+    "uniqueStates": [
+      "Alabama",
+      "Alaska",
+      "Alberta",
+      "Arizona",
+      "Arkansas",
+      "British Columbia",
+      "California",
+      "Canada",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "District of Columbia",
+      "Florida",
+      "GB",
+      "Georgia",
+      "Hawaii",
+      "Idaho",
+      "Illinois",
+      "Inc.",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "LLC",
+      "LLC.",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Metropolitan City of Naples",
+      "Miami",
+      "Michigan",
+      "Minnesota",
+      "Missouri",
+      "Montana",
+      "Nebraska",
+      "Nevada",
+      "New Hampshire",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "ON",
+      "Ohio",
+      "Oklahoma",
+      "Ontario",
+      "Oregon",
+      "Pennsylvania",
+      "Province of Potenza",
+      "Rhineland-Palatinate",
+      "South Carolina",
+      "South Dakota",
+      "Tampa",
+      "Tennessee",
+      "Texas",
+      "Tokyo",
+      "Utah",
+      "Vermont",
+      "Virginia",
+      "Washington",
+      "West Palm Beach",
+      "West Virginia",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "listingsByCategory": {
+      "project-management": 1176,
+      "operations": 193,
+      "resource-management": 1
+    },
+    "listingsByIndustry": {
+      "Architecture & Engineering": 1370
+    },
+    "unmatchedIndustries": [],
+    "aiCallsMade": 0,
+    "aiCallsSkipped": 0,
+    "topCompanies": [
+      {
+        "name": "ardurra.com",
+        "count": 100
+      },
+      {
+        "name": "Donald W. McIntosh Associates",
+        "count": 60
+      },
+      {
+        "name": "Partner Engineering",
+        "count": 52
+      },
+      {
+        "name": "Helix Electric",
+        "count": 51
+      },
+      {
+        "name": "Salas O'Brien",
+        "count": 48
+      },
+      {
+        "name": "DOWL",
+        "count": 46
+      },
+      {
+        "name": "MD Design",
+        "count": 46
+      },
+      {
+        "name": "Fisher Associates",
+        "count": 45
+      },
+      {
+        "name": "Perkins and Will",
+        "count": 44
+      },
+      {
+        "name": "KPFF Consulting Engineers Iowa",
+        "count": 43
+      }
+    ]
   }
 ]
