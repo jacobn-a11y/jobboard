@@ -38607,5 +38607,130 @@
         "count": 19
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-16T03:48:41.064Z",
+    "durationMs": 689055,
+    "summary": {
+      "totalIngested": 4577,
+      "afterDedup": 4213,
+      "afterFilter": 687,
+      "afterQualityFilter": 198,
+      "created": 109,
+      "updated": 89,
+      "expired": 133,
+      "deleted": 109,
+      "skipped": 489,
+      "errors": 0
+    },
+    "uniqueCompanies": 108,
+    "uniqueStates": [
+      "Alabama",
+      "Alberta",
+      "Arizona",
+      "Australia",
+      "California",
+      "Canada",
+      "Colorado",
+      "Connecticut",
+      "Florida",
+      "GB",
+      "Georgia",
+      "Idaho",
+      "Illinois",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "LLC.",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Metropolitan City of Naples",
+      "Miami",
+      "Michigan",
+      "Minnesota",
+      "Missouri",
+      "Montana",
+      "New Jersey",
+      "New York",
+      "North Carolina",
+      "North Dakota",
+      "Nova Scotia",
+      "ON",
+      "Ohio",
+      "Oklahoma",
+      "Ontario",
+      "Oregon",
+      "Pennsylvania",
+      "Province of Potenza",
+      "Rhineland-Palatinate",
+      "South Carolina",
+      "South Dakota",
+      "Tampa",
+      "Tennessee",
+      "Texas",
+      "Tokyo",
+      "Utah",
+      "Virginia",
+      "Washington",
+      "West Palm Beach",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "listingsByCategory": {
+      "project-management": 601,
+      "operations": 85,
+      "resource-management": 1
+    },
+    "listingsByIndustry": {
+      "Architecture & Engineering": 687
+    },
+    "unmatchedIndustries": [],
+    "aiCallsMade": 0,
+    "aiCallsSkipped": 0,
+    "topCompanies": [
+      {
+        "name": "Fisher Associates",
+        "count": 48
+      },
+      {
+        "name": "KPFF Consulting Engineers Iowa",
+        "count": 42
+      },
+      {
+        "name": "Bkf Engineers",
+        "count": 39
+      },
+      {
+        "name": "LaBella Associates, D.P.C.",
+        "count": 36
+      },
+      {
+        "name": "ASEC Engineers",
+        "count": 29
+      },
+      {
+        "name": "WithersRavenel",
+        "count": 27
+      },
+      {
+        "name": "Lockwood Andrews & Newnam inc",
+        "count": 20
+      },
+      {
+        "name": "The Beck Group",
+        "count": 19
+      },
+      {
+        "name": "BETA Group",
+        "count": 18
+      },
+      {
+        "name": "Cuhaci & Peterson Architects, Engineers, Planners, Inc",
+        "count": 17
+      }
+    ]
   }
 ]
