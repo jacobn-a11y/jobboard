@@ -39524,5 +39524,131 @@
         "count": 18
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-22T15:54:17.206Z",
+    "durationMs": 659889,
+    "summary": {
+      "totalIngested": 4605,
+      "afterDedup": 4258,
+      "afterFilter": 726,
+      "afterQualityFilter": 197,
+      "created": 102,
+      "updated": 95,
+      "expired": 126,
+      "deleted": 102,
+      "skipped": 529,
+      "errors": 0
+    },
+    "uniqueCompanies": 116,
+    "uniqueStates": [
+      "Alberta",
+      "Arizona",
+      "California",
+      "Canada",
+      "China",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "Florida",
+      "GB",
+      "Georgia",
+      "Idaho",
+      "Illinois",
+      "Iowa",
+      "Kansas",
+      "LLC.",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Metropolitan City of Naples",
+      "Miami",
+      "Minnesota",
+      "Missouri",
+      "Montana",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "North Dakota",
+      "Nova Scotia",
+      "ON",
+      "Ohio",
+      "Oklahoma",
+      "Ontario",
+      "Oregon",
+      "Pennsylvania",
+      "Province of Potenza",
+      "Rhineland-Palatinate",
+      "Solomon Island Branch",
+      "South Africa",
+      "South Carolina",
+      "South Dakota",
+      "Tampa",
+      "Tennessee",
+      "Texas",
+      "Tokyo",
+      "United Kingdom",
+      "Utah",
+      "Virginia",
+      "Washington",
+      "West Palm Beach",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "listingsByCategory": {
+      "project-management": 633,
+      "operations": 92,
+      "resource-management": 1
+    },
+    "listingsByIndustry": {
+      "Architecture & Engineering": 726
+    },
+    "unmatchedIndustries": [],
+    "aiCallsMade": 0,
+    "aiCallsSkipped": 0,
+    "topCompanies": [
+      {
+        "name": "Fisher Associates",
+        "count": 44
+      },
+      {
+        "name": "KPFF Consulting Engineers Iowa",
+        "count": 41
+      },
+      {
+        "name": "Bkf Engineers",
+        "count": 39
+      },
+      {
+        "name": "LaBella Associates, D.P.C.",
+        "count": 31
+      },
+      {
+        "name": "ASEC Engineers",
+        "count": 30
+      },
+      {
+        "name": "WithersRavenel",
+        "count": 27
+      },
+      {
+        "name": "Lockwood Andrews & Newnam inc",
+        "count": 20
+      },
+      {
+        "name": "R. A. Smith",
+        "count": 20
+      },
+      {
+        "name": "The Structural Group",
+        "count": 19
+      },
+      {
+        "name": "Cobb Fendley  Associates",
+        "count": 19
+      }
+    ]
   }
 ]
