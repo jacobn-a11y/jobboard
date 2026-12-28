@@ -40334,5 +40334,140 @@
         "count": 19
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-28T19:01:46.394Z",
+    "durationMs": 665651,
+    "summary": {
+      "totalIngested": 4117,
+      "afterDedup": 3760,
+      "afterFilter": 721,
+      "afterQualityFilter": 202,
+      "created": 102,
+      "updated": 100,
+      "expired": 123,
+      "deleted": 101,
+      "skipped": 519,
+      "errors": 0
+    },
+    "uniqueCompanies": 112,
+    "uniqueStates": [
+      "AB",
+      "Alabama",
+      "Alaska",
+      "Alberta",
+      "Arizona",
+      "Australia",
+      "California",
+      "Canada",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "Florida",
+      "GB",
+      "Georgia",
+      "Idaho",
+      "Illinois",
+      "Inc. - Albuquerque Office",
+      "Inc. - Atlanta Office",
+      "Inc. - Denver Office",
+      "Inc. - Kansas City Office",
+      "Inc. - San Francisco - Larkspur Office",
+      "Inc. - San Francisco - San Mateo Office",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "LLC.",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Metropolitan City of Naples",
+      "Miami",
+      "Minnesota",
+      "Missouri",
+      "Montana",
+      "Nevada",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "North Dakota",
+      "Nova Scotia",
+      "ON",
+      "Ohio",
+      "Oklahoma",
+      "Ontario",
+      "Oregon",
+      "Pennsylvania",
+      "Province of Potenza",
+      "Rhineland-Palatinate",
+      "South Africa",
+      "South Carolina",
+      "South Dakota",
+      "Tampa",
+      "Tennessee",
+      "Texas",
+      "Tokyo",
+      "Utah",
+      "Virginia",
+      "Washington",
+      "West Palm Beach",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "listingsByCategory": {
+      "project-management": 642,
+      "operations": 78,
+      "resource-management": 1
+    },
+    "listingsByIndustry": {
+      "Architecture & Engineering": 721
+    },
+    "unmatchedIndustries": [],
+    "aiCallsMade": 0,
+    "aiCallsSkipped": 0,
+    "topCompanies": [
+      {
+        "name": "Fisher Associates",
+        "count": 44
+      },
+      {
+        "name": "Bkf Engineers",
+        "count": 40
+      },
+      {
+        "name": "KPFF Consulting Engineers Iowa",
+        "count": 40
+      },
+      {
+        "name": "LaBella Associates, D.P.C.",
+        "count": 34
+      },
+      {
+        "name": "ASEC Engineers",
+        "count": 30
+      },
+      {
+        "name": "WithersRavenel",
+        "count": 24
+      },
+      {
+        "name": "Lockwood Andrews & Newnam inc",
+        "count": 21
+      },
+      {
+        "name": "R. A. Smith",
+        "count": 20
+      },
+      {
+        "name": "LPA",
+        "count": 19
+      },
+      {
+        "name": "The Structural Group",
+        "count": 19
+      }
+    ]
   }
 ]
