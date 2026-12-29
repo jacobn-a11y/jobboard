@@ -40469,5 +40469,136 @@
         "count": 19
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-29T16:34:23.430Z",
+    "durationMs": 670693,
+    "summary": {
+      "totalIngested": 4591,
+      "afterDedup": 4234,
+      "afterFilter": 760,
+      "afterQualityFilter": 205,
+      "created": 101,
+      "updated": 104,
+      "expired": 126,
+      "deleted": 104,
+      "skipped": 555,
+      "errors": 0
+    },
+    "uniqueCompanies": 121,
+    "uniqueStates": [
+      "AB",
+      "Alabama",
+      "Alaska",
+      "Alberta",
+      "Arizona",
+      "California",
+      "Canada",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "Florida",
+      "GB",
+      "Georgia",
+      "Guam",
+      "Idaho",
+      "Illinois",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "LLC.",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Metropolitan City of Naples",
+      "Miami",
+      "Minnesota",
+      "Missouri",
+      "Montana",
+      "Nebraska",
+      "Nevada",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "North Dakota",
+      "Nova Scotia",
+      "ON",
+      "Ohio",
+      "Oklahoma",
+      "Ontario",
+      "Oregon",
+      "Pennsylvania",
+      "Province of Potenza",
+      "Rhineland-Palatinate",
+      "Solomon Island Branch",
+      "South Africa",
+      "South Carolina",
+      "South Dakota",
+      "Tampa",
+      "Tennessee",
+      "Texas",
+      "Tokyo",
+      "Utah",
+      "Virginia",
+      "Washington",
+      "West Palm Beach",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "listingsByCategory": {
+      "project-management": 668,
+      "operations": 91,
+      "resource-management": 1
+    },
+    "listingsByIndustry": {
+      "Architecture & Engineering": 760
+    },
+    "unmatchedIndustries": [],
+    "aiCallsMade": 0,
+    "aiCallsSkipped": 0,
+    "topCompanies": [
+      {
+        "name": "Fisher Associates",
+        "count": 44
+      },
+      {
+        "name": "Bkf Engineers",
+        "count": 41
+      },
+      {
+        "name": "KPFF Consulting Engineers Iowa",
+        "count": 40
+      },
+      {
+        "name": "LaBella Associates, D.P.C.",
+        "count": 34
+      },
+      {
+        "name": "ASEC Engineers",
+        "count": 30
+      },
+      {
+        "name": "WithersRavenel",
+        "count": 24
+      },
+      {
+        "name": "Lockwood Andrews & Newnam inc",
+        "count": 21
+      },
+      {
+        "name": "The Structural Group",
+        "count": 20
+      },
+      {
+        "name": "R. A. Smith",
+        "count": 20
+      },
+      {
+        "name": "LPA",
+        "count": 19
+      }
+    ]
   }
 ]
